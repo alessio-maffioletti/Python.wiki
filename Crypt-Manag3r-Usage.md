@@ -1,6 +1,6 @@
 Here is the usage of my tool crypt_manager
 
-To get a general help massage on the usage type:
+To get a general help message on the usage, type:
 
 `python3 crypt_manager.py --help`
 
