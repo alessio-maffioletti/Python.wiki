@@ -11,6 +11,7 @@ First you need to generate a key that you can use for encryption and decrypton:
 Then you can use this key to encrypt a message of your choice:
 
 `python3 crypt_manager.py encrypt --message 'this is your very secret message' --keyfile key.txt`
+
 the output will look like following and is your encrypted message:
 `'aKbqMbqMz?MqN&jNaMzNqq>*N'`
 
