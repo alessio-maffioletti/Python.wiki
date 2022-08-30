@@ -17,6 +17,6 @@ the output will look like following and is your encrypted message:
 
 Now you can decrypt this message with the same key:
 
-`python3 crypt_manager.py decrypt --message 'aKbqMbqMz?MqN&jNaMzNqq>*N' --keyfle key.txt`
+`python3 crypt_manager.py decrypt --message 'aKbqMbqMz?MqN&jNaMzNqq>*N' --keyfile key.txt`
 
 If your output is the decrypted message - Congratulations!
