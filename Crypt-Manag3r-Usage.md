@@ -1,4 +1,4 @@
-Here is the usage of my tool crypt_manager
+# **Here is the usage of my tool crypt_manager**
 
 To get a general help message on the usage, type:
 
